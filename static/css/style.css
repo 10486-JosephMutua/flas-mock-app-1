@@ -1,0 +1,9 @@
+body { font-family: Arial; background: #0f172a; color: #e5e7eb; }
+nav a { margin: 10px; color: #38bdf8; text-decoration: none; }
+.container { padding: 30px; }
+button { padding: 10px; background: #38bdf8; border: none; }
+.fade-in { animation: fade 1.5s; }
+.slide-in { animation: slide 1s; }
+@keyframes fade { from {opacity:0} to {opacity:1} }
+@keyframes slide { from {transform:translateX(-50px)} to {transform:translateX(0)} }
+.flash { color: #f87171; }
